@@ -1,0 +1,25 @@
+﻿* { margin: 0; padding: 0; box-sizing: border-box; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; } body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: var(--background-color); color: var(--text-primary); line-height: 1.5; } code { font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace; } :root { /* iOS 18 Colors */ --primary-color: #0070F5; --secondary-color: #5AC8FA; --accent-color: #30D158; --danger-color: #FF3A30; --warning-color: #FF9500; --info-color: #5AC8FA; --success-color: #34C759; /* Light Mode Colors */ --background-color: #F5F5F7; --card-background: #FFFFFF; --text-primary: #1D1D1F; --text-secondary: #3A3A3C; --text-tertiary: #6E6E73; --border-color: #D1D1D6; --separator-color: #C5C5C7; /* Status Colors */ --status-new: #5AC8FA; --status-processing: #FF9F0A; --status-completed: #34C759; --status-cancelled: #FF3A30; --status-active: #34C759; --status-inactive: #8E8E93; /* UI Elements */ --nav-background: rgba(255, 255, 255, 0.92); --nav-blur: 15px; --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08); --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.06); --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.05); /* Rounded Corners */ --border-radius-sm: 10px; --border-radius-md: 14px; --border-radius-lg: 22px; /* Animations */ --transition-fast: 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94); --transition-normal: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Typography */ --font-size-xs: 12px; --font-size-sm: 14px; --font-size-md: 16px; --font-size-lg: 18px; --font-size-xl: 20px; --font-size-xxl: 24px; --font-weight-regular: 400; --font-weight-medium: 500; --font-weight-semibold: 600; --font-weight-bold: 700; /* Spacing */ --spacing-xs: 4px; --spacing-sm: 8px; --spacing-md: 16px; --spacing-lg: 24px; --spacing-xl: 32px; }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Dark Mode Colors */
+    --background-color: #121214;
+    --card-background: #2C2C2E;
+    --text-primary: #FFFFFF;
+    --text-secondary: #EBEBF0;
+    --text-tertiary: #AEAEB2;
+    --border-color: #38383A;
+    --separator-color: #545458;
+    --nav-background: rgba(28, 28, 30, 0.92);
+    
+    /* Status Colors Dark */
+    --status-new: #0A84FF;
+    --status-processing: #FF9F0A;
+    --status-completed: #30D158;
+    --status-cancelled: #FF453A;
+    --status-active: #30D158;
+    --status-inactive: #8E8E93;
+  }
+}
+
+a { text-decoration: none; color: var(--primary-color); } button { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; border: none; background: none; cursor: pointer; padding: 0; outline: none; }
